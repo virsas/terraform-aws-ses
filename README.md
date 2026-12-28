@@ -16,13 +16,13 @@ A Terraform module for verifying a domain identity with [Amazon Simple Email Ser
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.8, < 7.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0, < 7.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.8, < 7.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.0, < 7.0 |
 
 ---
 
@@ -34,7 +34,7 @@ Verify a domain with the default `bounces` MAIL FROM prefix:
 
 ```hcl
 module "ses" {
-  source = "git::https://github.com/virsas/terraform-aws-ses.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ses.git?ref=v3.0"
 
   domain = "virsas.com"
 }
@@ -46,7 +46,7 @@ Use a custom MAIL FROM prefix and publish the verification, DKIM and MAIL FROM r
 
 ```hcl
 module "ses" {
-  source = "git::https://github.com/virsas/terraform-aws-ses.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ses.git?ref=v3.0"
 
   domain           = "virsas.com"
   mail_from_prefix = "mail"
